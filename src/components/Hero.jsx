@@ -11,11 +11,11 @@ function Hero() {
         Эвелина Конева
       </motion.h1>
 
-      <p className="hero-role">Frontend Developer</p>
+      <p className="hero-role">QA Engineer</p>
 
       <p className="hero-desc">
-        Разрабатываю современные интерфейсы и AI‑интеграции.
-        Основной фокус: React, UI Engineering, AI Applications.
+        Разрабатываю и тестирую современные интерфейсы и AI‑интеграции.
+        Основной фокус: QA, React, UI Engineering, AI Applications.
       </p>
 
       <div className="hero-meta">
